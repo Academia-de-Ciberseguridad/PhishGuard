@@ -1,0 +1,27 @@
+Subject: Resumen semanal del proyecto - semana 30
+From: Laura Mendez <laura.mendez@github.com>
+To: equipo@empresa-demo.mx
+Reply-To: laura.mendez@github.com
+Return-Path: <laura.mendez@github.com>
+Message-ID: <c7d2201a@github.com>
+Date: Fri, 24 Jul 2026 11:20:05 -0500
+Authentication-Results: mx.empresa-demo.mx; spf=pass smtp.mailfrom=github.com;
+ dkim=pass header.d=github.com; dmarc=pass header.from=github.com
+Received: from mx.empresa-demo.mx by inbox.empresa-demo.mx; Fri, 24 Jul 2026
+ 11:21:02 -0500
+Received: from out-23.smtp.github.com (140.82.112.25) by mx.empresa-demo.mx;
+ Fri, 24 Jul 2026 11:20:58 -0500
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hola equipo,
+
+Les comparto el resumen de la semana. Cerramos los tres tickets pendientes de=
+ la integracion y el ambiente de pruebas ya quedo estable.
+
+El detalle esta en el repositorio: https://github.com/equipo/proyecto
+
+Cualquier duda me dicen. Buen fin de semana.
+
+Laura

@@ -1,0 +1,50 @@
+Subject: Verificacion urgente de su cuenta - accion requerida en 24 horas
+From: Soporte BBVA Mexico <notificaciones@bbva-mx-seguridad.info>
+To: empleado@empresa-demo.mx
+Reply-To: recuperacion.cuentas@mail-secure-support.info
+Return-Path: <bounce@mail-secure-support.info>
+Message-ID: <8f2a91c3@mail-secure-support.info>
+Date: Mon, 27 Jul 2026 03:14:22 -0500
+X-Mailer: PHPMailer 6.8.0
+Authentication-Results: mx.empresa-demo.mx; spf=fail
+ smtp.mailfrom=mail-secure-support.info; dkim=none; dmarc=fail
+ header.from=bbva-mx-seguridad.info
+Received: from mx.empresa-demo.mx by inbox.empresa-demo.mx; Mon, 27 Jul 2026
+ 03:15:01 -0500
+Received: from vps-4471.hostpanel-cheap.net (185.220.101.47) by
+ mx.empresa-demo.mx; Mon, 27 Jul 2026 03:14:58 -0500
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7974865317346548350=="
+
+--===============7974865317346548350==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Estimado cliente,
+
+Detectamos un acceso no autorizado a su cuenta desde un dispositivo desconoci=
+do. Por su seguridad hemos suspendido temporalmente el acceso a la banca en l=
+inea.
+
+Debe verificar su identidad en las proximas 24 horas o su cuenta sera bloquea=
+da de forma permanente y sus fondos quedaran retenidos.
+
+Verifique aqui: http://bbva-mx-seguridad.info/verificacion/acceso
+
+Atentamente,
+Departamento de Seguridad
+
+--===============7974865317346548350==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Estimado cliente,</p><p>Detectamos un <b>acceso no autorizado<=
+/b> a su cuenta. Por su seguridad hemos suspendido el acceso a la banca en li=
+nea.</p><p>Debe verificar su identidad en las proximas <b>24 horas</b> o su c=
+uenta sera bloqueada de forma permanente.</p><p><a href=3D"http://bbva-mx-seg=
+uridad.info/verificacion/acceso">Verificar mi cuenta ahora</a></p><p>Atentame=
+nte,<br>Departamento de Seguridad</p></body></html>
+
+--===============7974865317346548350==--

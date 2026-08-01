@@ -1,0 +1,44 @@
+Subject: Actualizacion de politica de contrasenas - Microsoft 365
+From: Microsoft 365 <no-reply@microsoft-365-account.info>
+To: usuario@empresa-demo.mx
+Reply-To: no-reply@microsoft-365-account.info
+Return-Path: <no-reply@microsoft-365-account.info>
+Message-ID: <44a1b0e9@microsoft-365-account.info>
+Date: Wed, 29 Jul 2026 08:41:19 -0500
+Authentication-Results: mx.empresa-demo.mx; spf=pass
+ smtp.mailfrom=microsoft-365-account.info; dkim=pass
+ header.d=microsoft-365-account.info; dmarc=pass
+ header.from=microsoft-365-account.info
+Received: from mx.empresa-demo.mx by inbox.empresa-demo.mx; Wed, 29 Jul 2026
+ 08:42:07 -0500
+Received: from mail-01.microsoft-365-account.info (194.87.216.133) by
+ mx.empresa-demo.mx; Wed, 29 Jul 2026 08:42:01 -0500
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0122724801346823003=="
+
+--===============0122724801346823003==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hola,
+
+Su organizacion actualizo la politica de contrasenas. Para seguir usando Micr=
+osoft 365 necesita confirmar su contrasena actual antes del viernes.
+
+Confirmar: https://microsoft-365-account.info/login/verify
+
+Equipo de Microsoft 365
+
+--===============0122724801346823003==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hola,</p><p>Su organizacion actualizo la politica de contrasen=
+as. Para seguir usando Microsoft 365 necesita confirmar su contrasena actual =
+antes del viernes.</p><p><a href=3D"https://microsoft-365-account.info/login/=
+verify">Confirmar contrasena</a></p><p>Equipo de Microsoft 365</p></body></ht=
+ml>
+
+--===============0122724801346823003==--
